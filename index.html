@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Douglas Gusmão — Desenvolvedor Full Stack</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DREWAWEB<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#about" class="nav-link">Sobre</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projetos</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-bg-particles" id="particles"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponível para projetos
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">Fala rede! Meu nome é</span>
+          <span class="title-name">Douglas Gusmão</span>
+        </h1>
+        <p class="hero-subtitle">
+          Desenvolvedor <span class="highlight">Full Stack</span> · Redes & Segurança Eletrônica · <span class="highlight">IoT</span>
+        </p>
+        <p class="hero-description">
+          Do software ao hardware: aplicações web de alta performance, infraestrutura de redes, automações e sistemas embarcados.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Ver Projetos
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Contato
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/douglas-j%C3%BAlio-da-paz-gusm%C3%A3o-705b0429b" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/douglasjulio_02" target="_blank" class="social-link" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://github.com/douglasjulio" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+      <div class="hero-image-container">
+        <div class="image-glow"></div>
+        <div class="image-env-ring"></div>          <div class="hero-image">
+            <div class="image-transition-layer"></div>
+            <div class="image-transition-layer layer-2"></div>
+            <img src="https://image.qwenlm.ai/generated-images/47e2416c-aa8d-44f9-a69c-7bf0ca332b09/_result.png" alt="Douglas Júlio" class="profile-img" id="profileImg" />
+          </div>
+          <div class="image-clearcoat"></div>
+          <div class="floating-icons">
+            <div class="float-icon icon-1"><i class="fab fa-react"></i></div>
+            <div class="float-icon icon-2"><i class="fab fa-node-js"></i></div>
+            <div class="float-icon icon-3"><i class="fas fa-microchip"></i></div>
+            <div class="float-icon icon-4"><i class="fas fa-network-wired"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sobre mim</span>
+        <h2 class="section-title">Quem sou eu</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card pbr-surface env-reflect">
+          <div class="about-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Formação</h3>
+          <p>Estudante de <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> e <strong>Analista de Suporte em TI</strong>.</p>
+        </div>
+        <div class="about-card pbr-surface env-reflect">
+          <div class="about-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Full Stack</h3>
+          <p>Construo aplicações web completas com <strong>Next.js, React, TypeScript, Node.js, PostgreSQL e Prisma</strong>.</p>
+        </div>
+        <div class="about-card pbr-surface env-reflect">
+          <div class="about-icon">
+            <i class="fas fa-server"></i>
+          </div>
+          <h3>Infraestrutura</h3>
+          <p>Configuro redes com <strong>MikroTik (RouterOS)</strong>, equipamentos <strong>Intelbras</strong> e CFTV <strong>Hikvision</strong>.</p>
+        </div>
+        <div class="about-card pbr-surface env-reflect">
+          <div class="about-icon">
+            <i class="fas fa-microchip"></i>
+          </div>
+          <h3>IoT & Embarcados</h3>
+          <p>Prototipagem e firmware com <strong>ESP32 e Arduino</strong>, usando <strong>PlatformIO</strong>.</p>
+        </div>
+      </div>
+      <div class="about-extra pbr-surface">
+        <div class="extra-content">
+          <div class="extra-icon"><i class="fab fa-linux"></i></div>
+          <div>
+            <h4>Ambiente de trabalho</h4>
+            <p>Linux Mint como sistema principal e Obsidian para gestão de conhecimento. Gosto de resolver problemas de ponta a ponta: construo o software, configuro a rede por onde ele roda e conecto o mundo físico com dispositivos embarcados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tecnologias</span>
+        <h2 class="section-title">Minhas Skills</h2>
+      </div>
+
+      <div class="skills-category">
+        <h3 class="category-title"><i class="fas fa-globe"></i> Web & Dados</h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="HTML5">
+            <img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
+            <span>HTML5</span>
+          </div>
+          <div class="skill-card" data-skill="CSS3">
+            <img src="https://skillicons.dev/icons?i=css" alt="CSS3" />
+            <span>CSS3</span>
+          </div>
+          <div class="skill-card" data-skill="JavaScript">
+            <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-card" data-skill="TypeScript">
+            <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />
+            <span>TypeScript</span>
+          </div>
+          <div class="skill-card" data-skill="React">
+            <img src="https://skillicons.dev/icons?i=react" alt="React" />
+            <span>React</span>
+          </div>
+          <div class="skill-card" data-skill="Next.js">
+            <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" />
+            <span>Next.js</span>
+          </div>
+          <div class="skill-card" data-skill="Node.js">
+            <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
+            <span>Node.js</span>
+          </div>
+          <div class="skill-card" data-skill="NestJS">
+            <img src="https://skillicons.dev/icons?i=nestjs" alt="NestJS" />
+            <span>NestJS</span>
+          </div>
+          <div class="skill-card" data-skill="Tailwind CSS">
+            <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
+            <span>Tailwind</span>
+          </div>
+          <div class="skill-card" data-skill="PostgreSQL">
+            <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+            <span>PostgreSQL</span>
+          </div>
+          <div class="skill-card" data-skill="MySQL">
+            <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+            <span>MySQL</span>
+          </div>
+          <div class="skill-card" data-skill="Prisma">
+            <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" />
+            <span>Prisma</span>
+          </div>
+          <div class="skill-card" data-skill="Docker">
+            <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+            <span>Docker</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <h3 class="category-title"><i class="fas fa-tools"></i> Ferramentas</h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="Git">
+            <img src="https://skillicons.dev/icons?i=git" alt="Git" />
+            <span>Git</span>
+          </div>
+          <div class="skill-card" data-skill="GitHub">
+            <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+            <span>GitHub</span>
+          </div>
+          <div class="skill-card" data-skill="VS Code">
+            <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
+            <span>VS Code</span>
+          </div>
+          <div class="skill-card" data-skill="Figma">
+            <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
+            <span>Figma</span>
+          </div>
+          <div class="skill-card" data-skill="Linux">
+            <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
+            <span>Linux</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <h3 class="category-title"><i class="fas fa-network-wired"></i> Redes & Segurança Eletrônica</h3>
+        <div class="skills-grid">
+          <div class="skill-card hardware-card">
+            <div class="hardware-icon mikrotik">
+              <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="20" fill="none" stroke="#a31f34" stroke-width="2"/><path d="M24 10 L24 38 M14 18 L34 18 M14 30 L34 30" stroke="#a31f34" stroke-width="2" fill="none"/></svg>
+            </div>
+            <span>MikroTik</span>
+          </div>
+          <div class="skill-card hardware-card">
+            <div class="hardware-icon intelbras">
+              <svg viewBox="0 0 48 48" width="48" height="48"><rect x="8" y="14" width="32" height="20" rx="4" fill="none" stroke="#e30613" stroke-width="2"/><circle cx="24" cy="24" r="6" fill="none" stroke="#e30613" stroke-width="2"/></svg>
+            </div>
+            <span>Intelbras</span>
+          </div>
+          <div class="skill-card hardware-card">
+            <div class="hardware-icon hikvision">
+              <svg viewBox="0 0 48 48" width="48" height="48"><rect x="6" y="16" width="36" height="16" rx="3" fill="none" stroke="#ff6b00" stroke-width="2"/><circle cx="36" cy="24" r="4" fill="none" stroke="#ff6b00" stroke-width="2"/><line x1="6" y1="24" x2="30" y2="24" stroke="#ff6b00" stroke-width="1.5"/></svg>
+            </div>
+            <span>Hikvision</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <h3 class="category-title"><i class="fas fa-microchip"></i> IoT & Embarcados</h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="Arduino">
+            <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
+            <span>Arduino</span>
+          </div>
+          <div class="skill-card hardware-card">
+            <div class="hardware-icon esp32">
+              <svg viewBox="0 0 48 48" width="48" height="48"><rect x="12" y="8" width="24" height="32" rx="3" fill="none" stroke="#e7352c" stroke-width="2"/><rect x="16" y="14" width="16" height="8" rx="1" fill="none" stroke="#e7352c" stroke-width="1.5"/><line x1="12" y1="28" x2="36" y2="28" stroke="#e7352c" stroke-width="1"/><circle cx="18" cy="34" r="2" fill="#e7352c"/><circle cx="24" cy="34" r="2" fill="#e7352c"/><circle cx="30" cy="34" r="2" fill="#e7352c"/></svg>
+            </div>
+            <span>ESP32</span>
+          </div>
+          <div class="skill-card hardware-card">
+            <div class="hardware-icon platformio">
+              <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="16" fill="none" stroke="#f7931e" stroke-width="2"/><path d="M24 12 L28 20 L24 18 L20 20 Z" fill="#f7931e"/><circle cx="24" cy="28" r="6" fill="none" stroke="#f7931e" stroke-width="2"/></svg>
+            </div>
+            <span>PlatformIO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projetos</span>
+        <h2 class="section-title">Projeto em Destaque</h2>
+      </div>
+
+      <div class="project-showcase pbr-surface">
+        <div class="project-content">
+          <div class="project-badge">
+             SaaS
+          </div>
+          <h3 class="project-title">navalhaapp</h3>
+          <p class="project-description">
+            SaaS de gestão para barbearias, focado em alta performance e em uma experiência de agendamento simples.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check"></i> Agendamento online 24h para o cliente</li>
+            <li><i class="fas fa-check"></i> Painéis separados para cliente e barbeiro</li>
+            <li><i class="fas fa-check"></i> Lembretes automáticos e histórico de serviços</li>
+            <li><i class="fas fa-check"></i> Integração com WhatsApp via Evolution API</li>
+          </ul>
+          <div class="project-stack">
+            <span class="stack-tag">Next.js</span>
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">TypeScript</span>
+            <span class="stack-tag">Node.js</span>
+            <span class="stack-tag">NestJS</span>
+            <span class="stack-tag">Tailwind CSS</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Prisma</span>
+            <span class="stack-tag">Docker</span>
+          </div>
+          <div class="project-libraries">
+            <span class="lib-label">UI & Forms:</span>
+            <span class="stack-tag secondary">Radix UI</span>
+            <span class="stack-tag secondary">React Hook Form</span>
+            <span class="stack-tag secondary">Zod</span>
+          </div>
+        </div>
+        <div class="project-visual">
+          <div class="project-mockup">
+            <div class="mockup-header">
+              <div class="mockup-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-url">navalhaapp.tech</div>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-sidebar">
+                <div class="sidebar-item active"></div>
+                <div class="sidebar-item"></div>
+                <div class="sidebar-item"></div>
+                <div class="sidebar-item"></div>
+              </div>
+              <div class="mockup-content">
+                <div class="content-header"></div>
+                <div class="content-cards">
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                </div>
+                <div class="content-table">
+                  <div class="table-row"></div>
+                  <div class="table-row"></div>
+                  <div class="table-row"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contato</span>
+        <h2 class="section-title">Vamos conversar?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card pbr-surface env-reflect">
+          <div class="contact-icon linkedin">
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>Conecte-se profissionalmente</p>
+          <a href="https://www.linkedin.com/in/douglas-j%C3%BAlio-da-paz-gusm%C3%A3o-705b0429b" target="_blank" class="contact-link">
+            Ver perfil <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="contact-card pbr-surface env-reflect">
+          <div class="contact-icon instagram">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <h3>Instagram</h3>
+          <p>Acompanhe meu dia a dia</p>
+          <a href="https://www.instagram.com/drewaweb" target="_blank" class="contact-link">
+            @drewaweb <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="contact-card pbr-surface env-reflect">
+          <div class="contact-icon github">
+            <i class="fab fa-github"></i>
+          </div>
+          <h3>GitHub</h3>
+          <p>Veja meus repositórios</p>
+          <a href="https://github.com/DOUGLASWEB-DG" target="_blank" class="contact-link">
+            Ver repos <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>DREWAWEB<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">Criado por Douglas Gusmão</p>
+        <p class="footer-year">© 2026 — Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
