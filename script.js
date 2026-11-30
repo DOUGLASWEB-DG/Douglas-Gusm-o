@@ -3,7 +3,6 @@
  *
  * Conceitos traduzidos do código Three.js:
  * - randomGenerator(seed) → seed-based procedural generation
- * - CanvasTexture → procedural noise backgrounds
  * - InstancedMesh → particle system com transforms individuais
  * - MeshPhysicalMaterial → glass/clearcoat simulation
  * - Shadow mapping → multi-layer depth
@@ -24,66 +23,6 @@ function randomGenerator(seed) {
 }
 
 const random = randomGenerator(42)
-
-// ========================================
-// PROCEDURAL NOISE TEXTURE (CanvasTexture)
-// Gera noise procedural como no seu surface() com canvas
-// ========================================
-function createNoiseTexture(width, height, opacity) {
-  if (opacity === undefined) opacity = 0.03
-  const canvas = document.createElement('canvas')
-  canvas.width = width
-  canvas.height = height
-  const ctx = canvas.getContext('2d')
-
-  const imageData = ctx.createImageData(width, height)
-  const data = imageData.data
-  const noiseRandom = randomGenerator(7919)
-
-  for (let i = 0; i < data.length; i += 4) {
-    const value = noiseRandom() * 255
-    data[i] = value
-    data[i + 1] = value
-    data[i + 2] = value
-    data[i + 3] = opacity * 255
-  }
-
-  ctx.putImageData(imageData, 0, 0)
-  return canvas
-}
-
-// ========================================
-// PROCEDURAL GRADIENT TEXTURE
-// Como o seu panelMap com createLinearGradient
-// ========================================
-function createGradientTexture(width, height) {
-  const canvas = document.createElement('canvas')
-  canvas.width = width
-  canvas.height = height
-  const ctx = canvas.getContext('2d')
-
-  const gradient = ctx.createLinearGradient(0, 0, width, height)
-  gradient.addColorStop(0, '#0a0a1a')
-  gradient.addColorStop(0.3, '#0d0d1f')
-  gradient.addColorStop(0.6, '#08081a')
-  gradient.addColorStop(1, '#0a0a14')
-  ctx.fillStyle = gradient
-  ctx.fillRect(0, 0, width, height)
-
-  const noiseRandom = randomGenerator(31337)
-  for (let i = 0; i < 2000; i++) {
-    const x = noiseRandom() * width
-    const y = noiseRandom() * height
-    const size = noiseRandom() * 1.5
-    const alpha = noiseRandom() * 0.08
-    ctx.fillStyle = `rgba(139, 92, 246, ${alpha})`
-    ctx.beginPath()
-    ctx.arc(x, y, size, 0, Math.PI * 2)
-    ctx.fill()
-  }
-
-  return canvas
-}
 
 // ========================================
 // PARTICLE SYSTEM (InstancedMesh-like)
@@ -207,14 +146,16 @@ window.addEventListener('scroll', () => {
 })
 
 navToggle.addEventListener('click', () => {
-  navToggle.classList.toggle('active')
-  navLinks.classList.toggle('active')
+  const isOpen = navToggle.classList.toggle('active')
+  navLinks.classList.toggle('active', isOpen)
+  navToggle.setAttribute('aria-expanded', String(isOpen))
 })
 
 document.querySelectorAll('.nav-link').forEach(link => {
   link.addEventListener('click', () => {
     navToggle.classList.remove('active')
     navLinks.classList.remove('active')
+    navToggle.setAttribute('aria-expanded', 'false')
   })
 })
 
@@ -236,31 +177,6 @@ function updateActiveNav() {
   })
 }
 window.addEventListener('scroll', updateActiveNav)
-
-// ========================================
-// PROCEDURAL BACKGROUND
-// CanvasTexture com noise + gradient
-// ========================================
-function initProceduralBackground() {
-  const heroBg = document.getElementById('heroBg')
-  if (!heroBg) return
-
-  const gradientCanvas = createGradientTexture(800, 600)
-  gradientCanvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;opacity:0.6;'
-  heroBg.appendChild(gradientCanvas)
-
-  const noiseCanvas = createNoiseTexture(512, 512, 0.04)
-  noiseCanvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:0.4;'
-  heroBg.appendChild(noiseCanvas)
-
-  const lightDiv = document.createElement('div')
-  lightDiv.style.cssText = `
-    position:absolute;inset:0;
-    background: radial-gradient(ellipse at 70% 40%, rgba(139,92,246,0.06) 0%, transparent 50%),
-                radial-gradient(ellipse at 30% 70%, rgba(59,130,246,0.04) 0%, transparent 40%);
-  `
-  heroBg.appendChild(lightDiv)
-}
 
 // ========================================
 // PARTICLE SYSTEM INIT
@@ -309,7 +225,7 @@ function initCursorGlow() {
 function initParallax3D() {
   if (window.innerWidth <= 768) return
 
-  const cards = document.querySelectorAll('.pbr-surface, .skill-card, .project-mockup')
+  const cards = document.querySelectorAll('.pbr-surface, .skill-card')
 
   cards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
@@ -360,7 +276,7 @@ function initImageParallax() {
 // ========================================
 function initScrollReveal() {
   const elements = document.querySelectorAll(
-    '.about-card, .about-extra, .skills-category, .project-showcase, .contact-card, .section-header'
+    '.skills-category, .contact-card, .section-header'
   )
 
   elements.forEach(el => {
@@ -431,7 +347,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // INIT ALL
 // ========================================
 function init() {
-  initProceduralBackground()
   initParticles()
   initCursorGlow()
   initParallax3D()
@@ -452,4 +367,4 @@ if (document.readyState === 'loading') {
 }
 
 console.log('%c🚀 Portfolio — PBR-Inspired Design', 'color: #8b5cf6; font-size: 14px; font-weight: bold;')
-console.log('%cEfeitos: Procedural Noise · InstancedMesh Particles · Parallax 3D · Clearcoat Glass · Shadow Mapping', 'color: #a0a0b0; font-size: 11px;')
+console.log('%cEfeitos: InstancedMesh Particles · Parallax 3D · Clearcoat Glass · Shadow Mapping', 'color: #a0a0b0; font-size: 11px;')
