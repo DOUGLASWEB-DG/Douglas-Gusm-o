@@ -362,7 +362,7 @@ img { max-width: 100%; display: block; }
   background:
     linear-gradient(180deg, rgba(8, 8, 12, 0.48), transparent 24%, transparent 65%, var(--bg-primary)),
     linear-gradient(90deg, rgba(8, 8, 12, 0.86) 0%, rgba(8, 8, 12, 0.58) 55%, rgba(8, 8, 12, 0.3) 100%),
-    url("./hero-fundo.webp") 63% center / cover no-repeat,
+    url("./assets/portfolio/hero-fundo.webp") 63% center / cover no-repeat,
     var(--bg-primary);
 }
 
@@ -1333,7 +1333,7 @@ img { max-width: 100%; display: block; }
   .hero-bg {
     background:
       linear-gradient(180deg, rgba(8, 8, 12, 0.38), rgba(8, 8, 12, 0.84) 48%, var(--bg-primary)),
-      url("./hero-fundo.webp") 68% center / cover no-repeat,
+      url("./assets/portfolio/hero-fundo.webp") 68% center / cover no-repeat,
       var(--bg-primary);
   }
   .section { padding: 70px 0; }
