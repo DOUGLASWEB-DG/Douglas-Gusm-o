@@ -220,33 +220,6 @@ function initCursorGlow() {
 }
 
 // ========================================
-// PARALLAX 3D — Normal map depth simulation
-// ========================================
-function initParallax3D() {
-  if (window.innerWidth <= 768) return
-
-  const cards = document.querySelectorAll('.pbr-surface, .skill-card')
-
-  cards.forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect()
-      const x = (e.clientX - rect.left) / rect.width - 0.5
-      const y = (e.clientY - rect.top) / rect.height - 0.5
-
-      const rotateX = y * -6
-      const rotateY = x * 6
-      const translateZ = 10
-
-      card.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(${translateZ}px) translateY(-6px)`
-    })
-
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = ''
-    })
-  })
-}
-
-// ========================================
 // PROFILE IMAGE PARALLAX
 // ========================================
 function initImageParallax() {
@@ -323,7 +296,7 @@ function initSkillStagger() {
   document.querySelectorAll('.skill-card').forEach(card => {
     card.style.opacity = '0'
     card.style.transform = 'translateY(20px) scale(0.95)'
-    card.style.transition = 'opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1), background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease'
+    card.style.transition = 'opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1)'
   })
 }
 
@@ -349,7 +322,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 function init() {
   initParticles()
   initCursorGlow()
-  initParallax3D()
   initImageParallax()
   initScrollReveal()
   initSkillStagger()

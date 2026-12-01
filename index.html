@@ -71,39 +71,39 @@
         <p class="hero-availability">Disponível para vagas de TI e projetos</p>
 
         <h1 class="hero-title">
-          <span class="title-line">Fala rede! Meu nome é</span>
+          <span class="title-line">Olá, eu sou</span>
           <span class="title-name">Douglas Gusmão</span>
         </h1>
 
         <p class="hero-subtitle">
-          Desenvolvedor <span class="highlight">Full Stack</span> · Redes & Segurança Eletrônica · <span class="highlight">IoT</span>
+          Desenvolvedor <span class="highlight">Full Stack</span> · Redes &amp; Segurança Eletrônica · <span class="highlight">IoT</span>
         </p>
 
         <p class="hero-description">
-          Do software ao hardware: aplicações web de alta performance, infraestrutura de redes, automações e sistemas embarcados.
+          Desenvolvo aplicações web, configuro redes e crio automações com dispositivos embarcados.
         </p>
 
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-rocket"></i> Ver Projetos
+            Ver projetos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </a>
 
-          <a href="#contact" class="btn btn-outline">
-            <i class="fas fa-paper-plane"></i> Contato
+          <a href="#contact" class="btn btn-contact">
+            Contato <i class="fa-regular fa-envelope" aria-hidden="true"></i>
           </a>
         </div>
 
         <div class="hero-social">
-          <a href="https://www.linkedin.com/in/douglas-j%C3%BAlio-da-paz-gusm%C3%A3o-705b0429b" target="_blank" class="social-link" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
+          <a href="https://www.linkedin.com/in/douglas-j%C3%BAlio-da-paz-gusm%C3%A3o-705b0429b" target="_blank" rel="noopener noreferrer" class="social-link social-link--linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
           </a>
 
-          <a href="https://www.instagram.com/douglasjulio_02" target="_blank" class="social-link" aria-label="Instagram">
-            <i class="fab fa-instagram"></i>
+          <a href="https://www.instagram.com/douglasjulio_02" target="_blank" rel="noopener noreferrer" class="social-link social-link--instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </a>
 
-          <a href="https://github.com/douglasjulio" target="_blank" class="social-link" aria-label="GitHub">
-            <i class="fab fa-github"></i>
+          <a href="https://github.com/douglasjulio" target="_blank" rel="noopener noreferrer" class="social-link social-link--github" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -291,26 +291,20 @@
         <div class="skills-grid">
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
-              <img src="./assets/marcas/mikrotik.svg" alt="" loading="lazy" />
+              <img src="./assets/marcas/mikrotik.svg" alt="MikroTik" class="hardware-logo-light" loading="lazy" />
             </div>
-
-            <span>MikroTik</span>
           </div>
 
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
-              <img src="./assets/marcas/intelbras.svg" alt="" loading="lazy" />
+              <img src="./assets/marcas/intelbras.svg" alt="Intelbras" loading="lazy" />
             </div>
-
-            <span>Intelbras</span>
           </div>
 
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
-              <img src="./assets/marcas/hikvision.svg" alt="" loading="lazy" />
+              <img src="./assets/marcas/hikvision.svg" alt="Hikvision" loading="lazy" />
             </div>
-
-            <span>Hikvision</span>
           </div>
         </div>
       </div>
@@ -345,7 +339,7 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
+  <!-- Projetos com capturas do Navalha e apresentação do Tô Brocado. -->
   <section class="section projects" id="projects" aria-labelledby="projects-title">
     <div class="container">
       <div class="section-header">
@@ -354,15 +348,12 @@
 
       <article class="project-showcase" aria-labelledby="navalha-title">
         <div class="project-content">
-          <div class="project-brand">
-            <img src="./assets/navalha/navalha-icone.webp" alt="" width="44" height="44" loading="lazy" />
-            <h3 id="navalha-title">Navalha.app</h3>
-          </div>
+          <h3 id="navalha-title" class="project-brand"><img src="./assets/navalha/navalha-icone.webp" alt="" width="36" height="36" loading="lazy" /> Navalha.app</h3>
           <p class="project-title">Gestão de barbearias, da agenda ao caixa.</p>
           <p class="project-description">O cliente agenda pelo link da barbearia. A equipe gerencia atendimentos, clientes, pacotes e finanças pelo painel.</p>
           <p class="project-contribution"><strong>Minha contribuição</strong> Implementei o agendamento online, o controle financeiro e o isolamento de dados e permissões por barbearia.</p>
           <p class="project-stack">Next.js · TypeScript · PostgreSQL · Prisma · Docker</p>
-          <a class="btn project-demo" href="https://demo.navalhaapp.tech/dashboard" target="_blank" rel="noopener noreferrer">Abrir demo <span aria-hidden="true">↗</span></a>
+          <a class="about-projects project-demo" href="https://demo.navalhaapp.tech/dashboard" target="_blank" rel="noopener noreferrer">Abrir demo <span aria-hidden="true">↗</span></a>
           <p class="project-note">O painel de demonstração pede login.</p>
         </div>
 
@@ -381,10 +372,12 @@
       </article>
 
       <article class="project-dev" aria-labelledby="cardapio-title">
-        <p class="project-status">Em desenvolvimento</p>
-        <h3 id="cardapio-title">Tô Brocado · Cardápio Digital</h3>
-        <p>Estou desenvolvendo um sistema para restaurantes receberem pedidos de entrega e retirada pelo cardápio online. A primeira versão prevê acompanhamento do pedido, confirmação manual de Pix e controle financeiro.</p>
-        <p class="project-stack">NestJS · TypeScript · PostgreSQL · Prisma</p>
+        <h3 id="cardapio-title" class="project-brand project-brand--tobrocado"><img src="./assets/tobrocado/to-brocado-icone.png" alt="Tô Brocado · Cardápio Digital, por DrewaWeb" width="1941" height="810" loading="lazy" /></h3>
+        <div class="project-dev-content">
+          <p class="project-status">Em desenvolvimento</p>
+          <p>Estou desenvolvendo um sistema para restaurantes receberem pedidos de entrega e retirada pelo cardápio online. A primeira versão prevê acompanhamento do pedido, confirmação manual de Pix e controle financeiro.</p>
+          <p class="project-stack">NestJS · TypeScript · PostgreSQL · Prisma</p>
+        </div>
       </article>
 
       <a class="about-projects" href="https://drewaweb.navalhaapp.tech/" target="_blank" rel="noopener noreferrer">Ver outros trabalhos na DrewaWeb <span aria-hidden="true">↗</span></a>
@@ -398,9 +391,9 @@
         <h2 class="section-title">Vamos conversar?</h2>
       </div>
       <div class="contact-grid">
-        <div class="contact-card pbr-surface env-reflect">
+        <div class="contact-card">
           <div class="contact-icon linkedin">
-            <i class="fab fa-linkedin-in"></i>
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
           </div>
           <h3>LinkedIn</h3>
           <p>Conecte-se profissionalmente</p>
@@ -408,9 +401,9 @@
             Ver perfil <i class="fas fa-arrow-right"></i>
           </a>
         </div>
-        <div class="contact-card pbr-surface env-reflect">
+        <div class="contact-card">
           <div class="contact-icon instagram">
-            <i class="fab fa-instagram"></i>
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </div>
           <h3>Instagram</h3>
           <p>Acompanhe meu dia a dia</p>
@@ -418,9 +411,9 @@
             @drewaweb <i class="fas fa-arrow-right"></i>
           </a>
         </div>
-        <div class="contact-card pbr-surface env-reflect">
+        <div class="contact-card">
           <div class="contact-icon github">
-            <i class="fab fa-github"></i>
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
           </div>
           <h3>GitHub</h3>
           <p>Veja meus repositórios</p>
@@ -439,8 +432,8 @@
         <div class="footer-logo">
           <span class="logo-bracket">&lt;</span>DREWAWEB<span class="logo-bracket">/&gt;</span>
         </div>
-        <p class="footer-text">Criado por Douglas Gusmão</p>
-        <p class="footer-year">© 2026 — Todos os direitos reservados</p>
+        <p class="footer-year">© 2026 DREWAWEB Tecnologia. Todos os direitos reservados.</p>
+        <p class="footer-text">Conectando um mundo de soluções na web.</p>
       </div>
     </div>
   </footer>
