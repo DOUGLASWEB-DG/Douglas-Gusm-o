@@ -4,6 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Douglas Gusmão — Desenvolvedor Full Stack</title>
+  <!-- Descrição para buscadores e endereço oficial. -->
+  <meta name="description" content="Portfólio de Douglas Gusmão, desenvolvedor Full Stack. Conheça meus projetos web e meu trabalho com redes, segurança eletrônica e IoT." />
+  <link rel="canonical" href="https://douglasgusmao.navalhaapp.tech/" />
+
+  <!-- Open Graph define a prévia para WhatsApp e outras redes. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Douglas Gusmão" />
+  <meta property="og:title" content="Douglas Gusmão — Desenvolvedor Full Stack" />
+  <meta property="og:description" content="Portfólio de Douglas Gusmão, desenvolvedor Full Stack. Conheça meus projetos web e meu trabalho com redes, segurança eletrônica e IoT." />
+  <meta property="og:url" content="https://douglasgusmao.navalhaapp.tech/" />
+  <meta property="og:image" content="https://douglasgusmao.navalhaapp.tech/assets/portfolio/compartilhamento.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Douglas Gusmão, desenvolvedor Full Stack. Redes, segurança eletrônica e IoT." />
+
+  <!-- Cartão de imagem grande para o X. -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Douglas Gusmão — Desenvolvedor Full Stack" />
+  <meta name="twitter:description" content="Portfólio de Douglas Gusmão, desenvolvedor Full Stack. Conheça meus projetos web e meu trabalho com redes, segurança eletrônica e IoT." />
+  <meta name="twitter:image" content="https://douglasgusmao.navalhaapp.tech/assets/portfolio/compartilhamento.jpg" />
+  <meta name="twitter:image:alt" content="Douglas Gusmão, desenvolvedor Full Stack. Redes, segurança eletrônica e IoT." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,12 +34,14 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
+
   <!-- Navbar -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#home" class="nav-logo">
         <span class="logo-bracket">&lt;</span>DREWAWEB<span class="logo-bracket">/&gt;</span>
       </a>
+
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active">Início</a></li>
         <li><a href="#about" class="nav-link">Sobre</a></li>
@@ -24,7 +49,9 @@
         <li><a href="#projects" class="nav-link">Projetos</a></li>
         <li class="nav-mobile-contact"><a href="#contact" class="nav-link">Contato</a></li>
       </ul>
+
       <a href="#contact" class="nav-contact">Contato <span aria-hidden="true">↗</span></a>
+
       <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
         <span></span>
         <span></span>
@@ -36,35 +63,45 @@
   <!-- Hero Section -->
   <section class="hero" id="home">
     <div class="hero-bg" aria-hidden="true"></div>
+
     <div class="hero-bg-particles" id="particles"></div>
+
     <div class="hero-container">
       <div class="hero-content">
         <p class="hero-availability">Disponível para vagas de TI e projetos</p>
+
         <h1 class="hero-title">
           <span class="title-line">Fala rede! Meu nome é</span>
           <span class="title-name">Douglas Gusmão</span>
         </h1>
+
         <p class="hero-subtitle">
           Desenvolvedor <span class="highlight">Full Stack</span> · Redes & Segurança Eletrônica · <span class="highlight">IoT</span>
         </p>
+
         <p class="hero-description">
           Do software ao hardware: aplicações web de alta performance, infraestrutura de redes, automações e sistemas embarcados.
         </p>
+
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">
             <i class="fas fa-rocket"></i> Ver Projetos
           </a>
+
           <a href="#contact" class="btn btn-outline">
             <i class="fas fa-paper-plane"></i> Contato
           </a>
         </div>
+
         <div class="hero-social">
           <a href="https://www.linkedin.com/in/douglas-j%C3%BAlio-da-paz-gusm%C3%A3o-705b0429b" target="_blank" class="social-link" aria-label="LinkedIn">
             <i class="fab fa-linkedin-in"></i>
           </a>
+
           <a href="https://www.instagram.com/douglasjulio_02" target="_blank" class="social-link" aria-label="Instagram">
             <i class="fab fa-instagram"></i>
           </a>
+
           <a href="https://github.com/douglasjulio" target="_blank" class="social-link" aria-label="GitHub">
             <i class="fab fa-github"></i>
           </a>
@@ -72,14 +109,22 @@
       </div>
 
       <div class="hero-image-wrapper">
-      <div class="hero-image-container">
-        <div class="image-glow"></div>
-        <div class="image-env-ring"></div>          <div class="hero-image">
+        <div class="hero-image-container">
+          <div class="image-glow"></div>
+          <div class="image-env-ring"></div>
+
+          <div class="hero-image">
             <div class="image-transition-layer"></div>
+
             <div class="image-transition-layer layer-2"></div>
-            <img src="./assets/portfolio/douglas-gusmao-retrato-portfolio.jpg" alt="Retrato de Douglas Gusmão" class="profile-img" id="profileImg" />
+
+            <img src="./assets/portfolio/douglas-gusmao-retrato-portfolio.jpg" alt="Retrato de Douglas Gusmão" class="profile-img" id="profileImg" draggable="false" />
+            <!-- A camada invisível recebe cliques antes do retrato. -->
+            <span class="profile-overlay" aria-hidden="true"></span>
           </div>
+
           <div class="image-clearcoat"></div>
+
           <div class="floating-icons" aria-hidden="true">
             <div class="float-icon icon-1"><img src="https://skillicons.dev/icons?i=react" alt="" width="32" height="32" /></div>
             <div class="float-icon icon-2"><img src="https://skillicons.dev/icons?i=nodejs" alt="" width="32" height="32" /></div>
@@ -91,6 +136,7 @@
         </div>
       </div>
     </div>
+
     <div class="scroll-indicator">
       <div class="scroll-line"></div>
     </div>
@@ -102,9 +148,12 @@
       <figure class="about-photo">
         <img src="./assets/portfolio/sobre-bancada.webp" alt="Ilustração de uma bancada com notebook, equipamento de rede e placa ESP32" width="960" height="1200" loading="lazy" decoding="async" />
       </figure>
+
       <div class="about-intro">
         <h2 id="about-title">Do software<br />ao <em>mundo físico.</em></h2>
+
         <p>Estudo Análise e Desenvolvimento de Sistemas (ADS) e atuo como analista de suporte em TI. Construo o software, configuro a rede por onde ele roda e conecto dispositivos embarcados.</p>
+
         <dl class="about-expertise">
           <dt>Full Stack</dt>
           <dd>Aplicações web com Next.js, React, TypeScript, Node.js, PostgreSQL e Prisma.</dd>
@@ -115,6 +164,7 @@
           <dt>Ambiente de trabalho</dt>
           <dd>Linux Mint no dia a dia e Obsidian para organizar o conhecimento.</dd>
         </dl>
+
         <a class="about-projects" href="#projects">Ver projetos <span aria-hidden="true">↗</span></a>
       </div>
     </div>
@@ -129,57 +179,71 @@
 
       <div class="skills-category">
         <h3 class="category-title"><img src="./assets/drewaweb/sites-codigo.webp" alt="" width="48" height="48" loading="lazy" /> Web &amp; Dados</h3>
+
         <div class="skills-grid">
           <div class="skill-card" data-skill="HTML5">
             <img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
             <span>HTML5</span>
           </div>
+
           <div class="skill-card" data-skill="CSS3">
             <img src="https://skillicons.dev/icons?i=css" alt="CSS3" />
             <span>CSS3</span>
           </div>
+
           <div class="skill-card" data-skill="JavaScript">
             <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
             <span>JavaScript</span>
           </div>
+
           <div class="skill-card" data-skill="TypeScript">
             <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />
             <span>TypeScript</span>
           </div>
+
           <div class="skill-card" data-skill="React">
             <img src="https://skillicons.dev/icons?i=react" alt="React" />
             <span>React</span>
           </div>
+
           <div class="skill-card" data-skill="Next.js">
             <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" />
             <span>Next.js</span>
           </div>
+
           <div class="skill-card" data-skill="Node.js">
             <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
             <span>Node.js</span>
           </div>
+
           <div class="skill-card" data-skill="NestJS">
             <img src="https://skillicons.dev/icons?i=nestjs" alt="NestJS" />
             <span>NestJS</span>
           </div>
+
           <div class="skill-card" data-skill="Tailwind CSS">
             <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
             <span>Tailwind</span>
           </div>
+
           <div class="skill-card" data-skill="PostgreSQL">
             <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
             <span>PostgreSQL</span>
           </div>
+
           <div class="skill-card" data-skill="MySQL">
             <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
             <span>MySQL</span>
           </div>
+
           <div class="skill-card" data-skill="Prisma">
             <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" />
             <span>Prisma</span>
           </div>
+
           <div class="skill-card" data-skill="Docker">
             <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+
             <span>Docker</span>
           </div>
         </div>
@@ -187,27 +251,33 @@
 
       <div class="skills-category">
         <h3 class="category-title"><img src="./assets/drewaweb/sistemas.webp" alt="" width="48" height="48" loading="lazy" /> Ferramentas</h3>
+
         <div class="skills-grid">
           <div class="skill-card" data-skill="Git">
             <img src="https://skillicons.dev/icons?i=git" alt="Git" />
             <span>Git</span>
           </div>
+
           <div class="skill-card" data-skill="GitHub">
             <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
             <span>GitHub</span>
           </div>
+
           <div class="skill-card" data-skill="VS Code">
             <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
             <span>VS Code</span>
           </div>
+
           <div class="skill-card" data-skill="Figma">
             <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
             <span>Figma</span>
           </div>
+
           <div class="skill-card" data-skill="Linux">
             <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
             <span>Linux</span>
           </div>
+
           <div class="skill-card" data-skill="Obsidian">
             <img src="https://skillicons.dev/icons?i=obsidian" alt="" />
             <span>Obsidian</span>
@@ -217,23 +287,29 @@
 
       <div class="skills-category">
         <h3 class="category-title"><img src="./assets/drewaweb/infraestrutura.webp" alt="" width="48" height="48" loading="lazy" /> Redes &amp; Segurança Eletrônica</h3>
+
         <div class="skills-grid">
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
               <img src="./assets/marcas/mikrotik.svg" alt="" loading="lazy" />
             </div>
+
             <span>MikroTik</span>
           </div>
+
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
               <img src="./assets/marcas/intelbras.svg" alt="" loading="lazy" />
             </div>
+
             <span>Intelbras</span>
           </div>
+
           <div class="skill-card hardware-card">
             <div class="hardware-brand">
               <img src="./assets/marcas/hikvision.svg" alt="" loading="lazy" />
             </div>
+
             <span>Hikvision</span>
           </div>
         </div>
@@ -241,21 +317,27 @@
 
       <div class="skills-category">
         <h3 class="category-title"><img src="./assets/drewaweb/automacao.webp" alt="" width="48" height="48" loading="lazy" /> IoT &amp; Embarcados</h3>
+
         <div class="skills-grid">
           <div class="skill-card" data-skill="Arduino">
             <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
+
             <span>Arduino</span>
           </div>
+
           <div class="skill-card hardware-card">
             <div class="hardware-icon esp32">
               <svg viewBox="0 0 48 48" width="48" height="48"><rect x="12" y="8" width="24" height="32" rx="3" fill="none" stroke="#e7352c" stroke-width="2"/><rect x="16" y="14" width="16" height="8" rx="1" fill="none" stroke="#e7352c" stroke-width="1.5"/><line x1="12" y1="28" x2="36" y2="28" stroke="#e7352c" stroke-width="1"/><circle cx="18" cy="34" r="2" fill="#e7352c"/><circle cx="24" cy="34" r="2" fill="#e7352c"/><circle cx="30" cy="34" r="2" fill="#e7352c"/></svg>
             </div>
+
             <span>ESP32</span>
           </div>
+
           <div class="skill-card hardware-card">
             <div class="hardware-icon platformio">
               <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="16" fill="none" stroke="#f7931e" stroke-width="2"/><path d="M24 12 L28 20 L24 18 L20 20 Z" fill="#f7931e"/><circle cx="24" cy="28" r="6" fill="none" stroke="#f7931e" stroke-width="2"/></svg>
             </div>
+
             <span>PlatformIO</span>
           </div>
         </div>
